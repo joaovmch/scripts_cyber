@@ -1,0 +1,2 @@
+Arquivo de demonstração. Os registros abaixo não foram capturados globalmente.
+[EXEMPLO] Texto fictício digitado voluntariamente no terminal.

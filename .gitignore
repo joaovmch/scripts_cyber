@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+.DS_Store
+Thumbs.db
+MALWARE/saida_criptografada/
+MALWARE/saida_restaurada/
+KEYLOGGER/log_pessoal.txt
